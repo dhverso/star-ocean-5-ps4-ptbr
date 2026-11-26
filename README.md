@@ -5,7 +5,7 @@
 ![Idioma](https://img.shields.io/badge/idioma-Portugu%C3%AAs%20(BR)-009c3b)
 ![Plataforma](https://img.shields.io/badge/plataforma-PlayStation%204-003791)
 ![Versão do jogo](https://img.shields.io/badge/vers%C3%A3o%20do%20jogo-Europa%20(CUSA03219)-555)
-![Release](https://img.shields.io/github/v/release/0xdhx0/star-ocean-5-ps4-ptbr?include_prereleases&label=patch)
+![Release](https://img.shields.io/github/v/release/dhverso/star-ocean-5-ps4-ptbr?include_prereleases&label=patch)
 ![Uso](https://img.shields.io/badge/uso-n%C3%A3o--comercial-c0392b)
 
 Tradução de fã do **Star Ocean: Integrity and Faithlessness** (PlayStation 4, versão europeia).
@@ -164,7 +164,7 @@ jogo e, se puder, mande um print. Toda correção de português também é bem-v
 
 ## 🙏 Créditos
 
-- **Tradução, revisão, imagens e ferramentas:** [0xdhx0](https://github.com/0xdhx0).
+- **Tradução, revisão, imagens e ferramentas:** [DHverso](https://github.com/dhverso).
 - **[Star Ocean: Integrity and Faithlessness PS4RT](https://github.com/Hoverbike51/Star-Ocean-Integrity-and-Faithlessness-PS4RT)**, que torna possível jogar (e testar a tradução) no PC.
 - **xdelta3** (aplicador do patch): Joshua MacDonald, [xdelta-gpl](https://github.com/jmacd/xdelta-gpl) (GPL-2.0).
 - **LibOrbisPkg** (extração e geração de PKG): maxton, [LibOrbisPkg](https://github.com/maxton/LibOrbisPkg) (LGPL-3.0).
