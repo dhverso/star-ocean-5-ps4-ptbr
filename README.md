@@ -165,6 +165,7 @@ jogo e, se puder, mande um print. Toda correção de português também é bem-v
 ## 🙏 Créditos
 
 - **Tradução, revisão, imagens e ferramentas:** [DHverso](https://github.com/dhverso).
+- **Acompanhe o DHverso:** [site](https://dhverso.com.br), [YouTube](https://www.youtube.com/@dhversobr) e [X](https://x.com/dhverso).
 - **[Star Ocean: Integrity and Faithlessness PS4RT](https://github.com/Hoverbike51/Star-Ocean-Integrity-and-Faithlessness-PS4RT)**, que torna possível jogar (e testar a tradução) no PC.
 - **xdelta3** (aplicador do patch): Joshua MacDonald, [xdelta-gpl](https://github.com/jmacd/xdelta-gpl) (GPL-2.0).
 - **LibOrbisPkg** (extração e geração de PKG): maxton, [LibOrbisPkg](https://github.com/maxton/LibOrbisPkg) (LGPL-3.0).
