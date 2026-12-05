@@ -1,4 +1,4 @@
-![Star Ocean: Integrity and Faithlessness — Tradução PT-BR](imagens/banner.png)
+![Star Ocean: Integrity and Faithlessness — Tradução PT-BR](imagens/banner_v2.png)
 
 # 🌌 Star Ocean: Integrity and Faithlessness (PS4) — Tradução PT-BR
 
