@@ -83,6 +83,8 @@ instalar: veja **💾 Instalação** abaixo.
 Você precisa da sua **própria cópia** do jogo para PS4, versão **europeia (CUSA03219)**, com o **texto em inglês** (a
 tradução substitui o arquivo de idioma inglês). **Este projeto não distribui o jogo.**
 
+> **Nota:** a versão europeia foi escolhida porque é a edição em que o PS4RT, a recompilação do jogo para PC, foi testado.
+
 - Para jogar no PC: o **[Star Ocean: Integrity and Faithlessness PS4RT](https://github.com/Hoverbike51/Star-Ocean-Integrity-and-Faithlessness-PS4RT)**
   (recompilação do jogo para PC) com o jogo **descompactado** (pasta `CUSA03219` com os arquivos `.cpk`).
 - Para jogar no console: PS4 ou PS5 desbloqueado (o instalador gera o PKG).
