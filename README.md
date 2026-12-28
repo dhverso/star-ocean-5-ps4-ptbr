@@ -1,4 +1,4 @@
-![Star Ocean: Integrity and Faithlessness — Tradução PT-BR](imagens/banner_v2.png)
+![Star Ocean: Integrity and Faithlessness — Tradução PT-BR](imagens/banner_v3.png)
 
 # 🌌 Star Ocean: Integrity and Faithlessness (PS4) — Tradução PT-BR
 
@@ -100,19 +100,22 @@ tradução substitui o arquivo de idioma inglês). **Este projeto não distribui
 
 Feche o jogo antes.
 
-**🪟 Windows**
-1. Baixe o zip `_Windows.zip` na página de [Releases](../../releases/latest) e descompacte (a pasta inteira).
-2. Dê dois cliques em **`Instalar Traducao (Windows).exe`** e escolha **1** (instalar ou atualizar).
-3. O instalador acha a pasta **`CUSA03219`** do jogo sozinho; se não achar, abre uma janela para você escolher a pasta.
+**🖥️ Windows**
+1. Baixe o zip `_Windows.zip` na página de [Releases](../../releases/latest) e extraia **tudo** numa pasta sua, nunca dentro da pasta do jogo.
+2. Abra o **`Instalar (Windows)`**. O Windows pode mostrar "O Windows protegeu o computador": clique em **Mais informações** e em
+   **Executar assim mesmo**.
+3. O instalador procura a pasta **`CUSA03219`** do jogo sozinho; se não achar, abre uma janela para você escolher.
+4. Escolha **1** e espere a mensagem "Tradução instalada!".
 
-**🐧 Linux**
-1. Baixe o zip `_Linux.zip`, descompacte e rode no terminal: `./instalar-traducao-linux` (não precisa instalar mais nada).
-2. Escolha **1** e a pasta `CUSA03219` (janela de pasta com kdialog/zenity, ou arraste a pasta para o terminal).
+**🐧 Linux e Steam Deck**
+1. Baixe o zip `_Linux.zip` e extraia tudo numa pasta sua. Não precisa instalar mais nada.
+2. Abra o `instalar (Linux).sh` com dois toques e escolha *Executar*. Se nada abrir: botão direito no arquivo →
+   *Propriedades* → *Permissões* → marque *É executável*.
+3. Escolha **1** e, se ele pedir, a pasta `CUSA03219`.
 
-**O que o instalador faz:** acha o `FAI_main_ps4_LgENG_14.cpk` na pasta `CUSA03219`, confere se é o original
-certo, aplica a tradução, confere o resultado e **guarda o original como `FAI_main_ps4_LgENG_14.cpk.orig`**. Para
-**atualizar** a partir de qualquer versão anterior, é só instalar de novo: ele sempre parte do `.orig`. Para
-**desinstalar**, rode o instalador e escolha **2**. A opção **3** confere o que está instalado.
+**O que o instalador faz:** confere se o `FAI_main_ps4_LgENG_14.cpk` é o original certo, aplica a tradução, confere o resultado e
+**guarda o original como `FAI_main_ps4_LgENG_14.cpk.orig`**. **Já tem uma versão antiga?** É só abrir o instalador novo e escolher **1**.
+**Para voltar ao original**, escolha **2**.
 
 Depois de instalar, abra o jogo do zero. Se usar *save state*, não carregue um state antigo: ele guarda o texto
 da versão anterior. Os saves normais do jogo continuam funcionando.
@@ -121,38 +124,32 @@ da versão anterior. Os saves normais do jogo continuam funcionando.
 
 No instalador do Windows ou do Linux:
 
-| Opção | O que faz | Escolhas |
-|---|---|---|
-| **4** | Extrai o PKG do jogo para uma pasta nova | Com a tradução ou só extrair |
-| **5** | Gera um PKG para instalar no console, a partir da pasta do jogo | Aplicar a tradução ou usar o arquivo de idioma que já está na pasta |
+| Opção | O que faz |
+|---|---|
+| **3** | Extrai o PKG do jogo para uma pasta nova e instala a tradução nela |
+| **4** | Gera um PKG traduzido para instalar no console, a partir da pasta do jogo |
 
 - Cada opção precisa de **31 GB livres** em disco NTFS, exFAT ou ext4.
 - A pasta do jogo e o PKG escolhido não são alterados. O `.orig` fica de fora do PKG gerado.
 - O PKG gerado mantém a versão do jogo. Para levar ao console, use pen drive exFAT ou a rede.
-- A opção 4 não abre PKG criptografado da PSN; nesse caso, use a pasta do jogo.
+- A opção 3 não abre PKG criptografado da PSN; nesse caso, use a pasta do jogo.
 - **O PKG gerado contém o jogo inteiro: é só para o seu uso, não compartilhe.**
-
-**Sem o instalador** (qualquer sistema), com o `xdelta3` (renomeie antes o original para `.orig`):
-```
-xdelta3 -d -s FAI_main_ps4_LgENG_14.cpk.orig arquivos/SO5_PTBR.xdelta FAI_main_ps4_LgENG_14.cpk
-```
-O MD5 esperado do arquivo traduzido está no `instalador.json` (o `hash` do arquivo `FAI_main_ps4_LgENG_14.cpk`).
 
 ## 🔒 Segurança
 
 - Baixe a tradução **só pela página de [Releases](../../releases) deste repositório**.
-- O zip traz o `SHA256SUMS.txt` com o código de cada arquivo, e o instalador confere o MD5 do original e do resultado
-  antes de trocar qualquer coisa.
+- O instalador **não usa a internet** e não coleta nada. Ele confere o original e o resultado antes de trocar qualquer coisa.
+- Ele é um **script**: dá para abrir os arquivos da pasta `ferramentas` e ler tudo o que ele faz. O PKG é lido e gravado pelo
+  LibOrbisPkg, um programa livre, com o código-fonte no zip.
 - O instalador não apaga o original: ele fica guardado como `.orig` na pasta do jogo.
 
 ## ❓ Não funcionou?
 
 | Sintoma | Causa provável |
 |---|---|
-| O instalador diz que o arquivo "não é o original esperado" | O jogo não é a versão europeia CUSA03219, ou o arquivo já foi alterado antes. Recoloque o original. |
-| "Já é a tradução, mas o original (.orig) não está na pasta" | Alguém apagou o `.orig`. Recoloque o arquivo original do jogo e rode de novo. |
+| O instalador diz que o arquivo "não é o original europeu, e não há cópia boa dele" | O jogo não é a versão europeia CUSA03219, o arquivo já foi alterado antes, ou alguém apagou o `.orig`. Recoloque o arquivo original do jogo e rode de novo. |
 | Textos misturados ou nomes de arquivo no lugar das falas | O jogo estava aberto na troca, ou foi carregado um *save state* antigo. Feche tudo e abra o jogo do zero. |
-| "Este PKG é criptografado" | O PKG é o formato da PSN, que a opção 4 não abre. Use a pasta do jogo. |
+| "Este PKG é criptografado" | O PKG é o formato da PSN, que a opção 3 não abre. Use a pasta do jogo. |
 | "A unidade é FAT32" | Esse formato não aceita arquivos maiores que 4 GB. Escolha um disco NTFS, exFAT ou ext4. |
 | Travamento | Abra uma issue informando onde aconteceu. |
 
