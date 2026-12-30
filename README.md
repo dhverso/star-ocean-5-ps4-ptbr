@@ -23,10 +23,8 @@ aviso legal no fim desta página).*
 |---|---|
 | ![Tela de título](imagens/fotos/01_titulo.jpg) | ![Menu principal](imagens/fotos/02_menu-principal.jpg) |
 | Tela de título | Menu principal (PV e PM) |
-| ![Glossário](imagens/fotos/03_glossario.jpg) | ![Começa a batalha](imagens/fotos/04_comeca-a-batalha.jpg) |
-| Glossário | Começo da batalha |
-| ![Habilidade de batalha](imagens/fotos/05_habilidade-de-batalha.jpg) | ![Resultado](imagens/fotos/06_resultado.jpg) |
-| Habilidade de batalha e combo | Resultado da batalha |
+| ![Glossário](imagens/fotos/03_glossario.jpg) | ![Habilidade de batalha](imagens/fotos/05_habilidade-de-batalha.jpg) |
+| Glossário | Habilidade de batalha e combo |
 
 ## 📥 Download
 
