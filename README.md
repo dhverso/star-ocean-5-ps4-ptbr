@@ -12,7 +12,7 @@ Tradução de fã do **Star Ocean: Integrity and Faithlessness** (PlayStation 4,
 **Tradução completa para o português do Brasil**, com menus, história, diálogos, magias, golpes, papéis, itens,
 monstros, lugares e imagens com texto em português.
 
-*Feita por fãs, para fãs. Gratuita, sem fins lucrativos e sem nenhuma ligação com a Square Enix ou a tri-Ace (veja o
+*Feita por fãs, para fãs. Sem fins lucrativos e sem nenhuma ligação com a Square Enix ou a tri-Ace (veja o
 aviso legal no fim desta página).*
 
 > ✅ O jogo inteiro está traduzido. Se achar algum problema, abra uma [issue](../../issues).
@@ -171,7 +171,7 @@ frase estranha, abra uma [issue](../../issues), porque toda sugestão ajuda.
 
 ## ⚖️ Aviso legal e uso
 
-- Esta é uma **tradução feita por fãs, para fãs**, **gratuita** e **sem fins lucrativos**.
+- Esta é uma **tradução feita por fãs, para fãs** e **sem fins lucrativos**.
 - **Não temos nenhuma ligação** com a Square Enix, a tri-Ace ou qualquer outra empresa envolvida no jogo. O projeto não
   é oficial, nem aprovado ou apoiado por elas.
 - *Star Ocean: Integrity and Faithlessness* e todos os nomes, marcas e personagens pertencem aos seus donos
